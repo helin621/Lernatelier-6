@@ -21,6 +21,7 @@ Ich möchte pro Lernatelier mindestens 2–3 Aufgaben erledigen.
 Ich möchte bei schwierigen Themen zuerst selbst versuchen, eine Lösung zu finden und danach Hilfe holen, wenn ich nicht weiterkomme.
 Ich möchte meine Programmierkenntnisse verbessern und mindestens ein kleines eigenes Projekt fertigstellen.
 Ich möchte meine Lernzeit besser nutzen und mich während der Arbeitszeit weniger ablenken lassen.
+
 ## Tagesplanungen 14.08.2026
 Heute möchte ich zuerst meine noch offenen Aufgaben erledigen. Danach möchte ich nach einer Idee für mein kleines Informatik-Projekt recherchieren
 ## Reflexion 14.08.2026
@@ -30,4 +31,20 @@ Heute habe ich sehr gut an meinen noch zu erledigenden Aufträgen arbeiten könn
 
 - [x] Offene Aufgaben aus den Informatik-Modulen beenden
 - [ ] ...
+- [ ] ...
+
+
+## Tagesplanung 11.12.2026
+
+Heute möchte ich an meinem kleinen Informatik-Projekt LearnAI weiterarbeiten. Dabei möchte ich vor allem die Chatfunktion verbessern, damit sie mehr wie ChatGPT funktioniert. Ausserdem möchte ich dafür sorgen, dass die KI den bisherigen Gesprächsverlauf berücksichtigt und natürlicher antwortet. Am Schluss möchte ich die Änderungen testen und überprüfen, ob alles funktioniert.
+
+## Reflexion 11.12.2026
+
+Heute konnte ich gut an meinem Informatik-Projekt LearnAI weiterarbeiten. Ich habe die Chatfunktion verbessert, damit die KI frühere Nachrichten berücksichtigen kann. Ausserdem habe ich den Antwortstil angepasst, damit LearnAI natürlicher antwortet und weniger Überschriften verwendet. Dabei konnte ich auch mehr über die Verbindung zwischen meiner Webseite und Ollama lernen. Insgesamt bin ich mit meinem Fortschritt zufrieden und wie ich heute gearbeitet habe.
+
+### Planung 18.12.2026
+3 bis 5 klar messbare Arbeitspakete.
+
+- [ ] Offene Aufgaben aus den Informatik-Modulen beenden
+- [ ] An meinem Projekt weiterarbeiten.
 - [ ] ...
